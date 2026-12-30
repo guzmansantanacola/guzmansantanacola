@@ -6,10 +6,6 @@
        width="100%" />
 </a>
 
-# Guzmán Santana
-
-### Full Stack Software Developer
-
 Business Applications · API Integrations · Automation · Applied AI
 
 Montevideo, Uruguay 🇺🇾
