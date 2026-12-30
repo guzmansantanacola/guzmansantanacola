@@ -1,13 +1,20 @@
 <div align="center">
+  
+<a href="https://guzmansantana.vercel.app/">
+  <img src="https://guzmansantana.vercel.app/og-image.png"
+       alt="Guzmán Santana - Software Developer"
+       width="100%" />
+</a>
 
 # Guzmán Santana
 
-### Full Stack Developer
+### Full Stack Software Developer
 
-Business Applications · API Integrations · Process Automation
+Business Applications · API Integrations · Automation · Applied AI
 
 Montevideo, Uruguay 🇺🇾
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-09090B?style=for-the-badge&logo=vercel&logoColor=white)](https://guzmansantana.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guzmansantanacola/)
 [![Email](https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guzmansantanacola@gmail.com)
 
@@ -17,67 +24,109 @@ Montevideo, Uruguay 🇺🇾
 
 ## About me
 
-I'm a Full Stack Developer based in Uruguay, experienced in building
-business applications, integrating APIs and automating operational
-processes in the retail industry.
+I'm a Full Stack Software Developer based in Uruguay, with experience
+building business applications, integrating APIs and automating
+operational processes in the retail industry.
 
-Currently working at **Tienda Inglesa**, where I develop and maintain
-enterprise applications, modernize legacy systems and build solutions
-that improve business operations.
+At **Tienda Inglesa**, I participate in the full software development
+lifecycle, from understanding business requirements to deploying
+and maintaining applications in production.
 
-I'm also contributing to an AI-powered project at **Young AI Leaders**,
-working with Python, PostgreSQL, vector databases and RAG architectures.
+I also volunteer at **Young AI Leaders**, contributing to the
+development of a RAG-based conversational assistant, focusing on
+database design, data ingestion and vector storage.
 
-Currently pursuing a degree in Information Technology at
+I'm currently studying Information Technology at
 **Universidad ORT Uruguay**.
 
-## Tech Stack
+My interests include software architecture, system integrations,
+automation and applied artificial intelligence.
+
+## Selected Projects
+
+### [Personal Portfolio](https://guzmansantana.vercel.app/)
+
+A bilingual developer portfolio featuring interactive generative
+geometry, scroll-driven transformations and responsive design.
+
+`React` `TypeScript` `Tailwind CSS` `Motion` `SVG`
+
+### [GastAI](https://github.com/guzmansantanacola/GastAI/tree/main)
+
+A personal finance application designed to manage income,
+expenses and financial activity through an interactive dashboard.
+
+`React` `Laravel` `PHP` `SQL`
+
+### Mapeo Sociedad Civil
+
+A collaborative AI initiative at Young AI Leaders focused on
+improving access to information about civil society organizations
+through Retrieval-Augmented Generation.
+
+My contribution focuses on database architecture, migrations
+and data ingestion.
+
+`Python` `LangGraph` `PostgreSQL` `pgvector` `Alembic`
+
+### [Academia Punta](https://github.com/guzmansantanacola/academiachoferespunta)
+
+A responsive website prototype for a driving school, featuring
+service information, driving categories and contact interfaces.
+
+`React` `JavaScript` `React Router` `Bootstrap`
+
+## Technologies
 
 ### Backend
 
-[![Backend](https://skillicons.dev/icons?i=php,laravel,cs,dotnet,python,nodejs)](https://skillicons.dev)
+![Backend](https://skillicons.dev/icons?i=php,laravel,cs,dotnet,python,nodejs)
 
 ### Frontend
 
-[![Frontend](https://skillicons.dev/icons?i=js,react,html,css,bootstrap,jquery)](https://skillicons.dev)
+![Frontend](https://skillicons.dev/icons?i=js,ts,react,html,css,tailwind,bootstrap,jquery)
 
 ### Databases
 
-[![Databases](https://skillicons.dev/icons?i=mysql,postgres,firebase)](https://skillicons.dev)
+![Databases](https://skillicons.dev/icons?i=mysql,postgres,firebase)
 
 SQL Server · MySQL · MariaDB · PostgreSQL · pgvector
 
 ### Tools & Development
 
-[![Tools](https://skillicons.dev/icons?i=git,github,docker,postman,vscode,visualstudio)](https://skillicons.dev)
+![Tools](https://skillicons.dev/icons?i=git,github,docker,postman,vscode,visualstudio,vite)
 
 ## Professional Experience
 
-- Enterprise web application development
-- REST API development and integration
-- Authentication and authorization systems
-- Role-based access control (RBAC)
-- Business process automation
-- SQL queries and stored procedures
-- Legacy application modernization
-- Production support and technical documentation
+**Tienda Inglesa — Software Development**
+<br>
+Processes & Productivity · June 2025 – Present
 
-## Applied Artificial Intelligence
+- Development and maintenance of enterprise web applications.
+- REST API development and ERP integrations.
+- Centralized identity and access management.
+- Authentication and role-based authorization.
+- Business process automation.
+- Database design, SQL queries and stored procedures.
+- Legacy application modernization.
+- Production support and technical documentation.
 
-Currently working with and learning about:
+## Applied AI
+
+Currently exploring and applying:
 
 - Retrieval-Augmented Generation (RAG)
 - Large Language Models (LLMs)
 - LangGraph
-- Vector embeddings
-- Semantic search
+- Vector embeddings and semantic search
 - AI agents and workflow automation
+- AI-assisted software development
 
 ## Education
 
-- Information Technology Analyst — Universidad ORT Uruguay
+- Information Technology Analyst — Universidad ORT Uruguay (In progress)
 - Frontend React Development — Coderhouse
-- Web Development — Jóvenes a Programar
+- Web Development & Manual Testing — Jóvenes a Programar
 
 ## Languages
 
@@ -88,8 +137,12 @@ Currently working with and learning about:
 
 <div align="center">
 
-**Open to remote software development opportunities.**
+### Let's build something together.
 
+Open to remote software development opportunities.
+
+[Portfolio](https://guzmansantana.vercel.app/)
+·
 [LinkedIn](https://www.linkedin.com/in/guzmansantanacola/)
 ·
 [Email](mailto:guzmansantanacola@gmail.com)
