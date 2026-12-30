@@ -132,10 +132,11 @@ Currently exploring and applying:
 ---
 
 <div align="center">
+  
+### Let's connect.
 
-### Let's build something together.
-
-Open to remote software development opportunities.
+Always interested in exchanging ideas about software
+development, technology and artificial intelligence.
 
 [Portfolio](https://guzmansantana.vercel.app/)
 ·
